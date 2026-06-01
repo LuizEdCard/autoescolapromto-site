@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1A365D"/>
+      <stop offset="100%" style="stop-color:#2B6CB0"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F59E0B"/>
+      <stop offset="100%" style="stop-color:#F97316"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="200" cy="160" r="130" fill="url(#bgGrad)" opacity="0.95"/>
+
+  <!-- Steering wheel outer ring -->
+  <circle cx="200" cy="160" r="95" fill="none" stroke="#F9FAFB" stroke-width="10" opacity="0.3"/>
+
+  <!-- Steering wheel inner ring -->
+  <circle cx="200" cy="160" r="75" fill="none" stroke="#F9FAFB" stroke-width="8"/>
+
+  <!-- Steering wheel spokes -->
+  <line x1="200" y1="85" x2="200" y2="120" stroke="#F9FAFB" stroke-width="8" stroke-linecap="round"/>
+  <line x1="147" y1="147" x2="170" y2="170" stroke="#F9FAFB" stroke-width="8" stroke-linecap="round"/>
+  <line x1="253" y1="147" x2="230" y2="170" stroke="#F9FAFB" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Checkmark overlay (pronto/prompt) -->
+  <polyline points="175,160 195,180 230,140" fill="none" stroke="url(#accentGrad)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Small speed lines on right -->
+  <line x1="290" y1="140" x2="310" y2="130" stroke="#F59E0B" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+  <line x1="295" y1="155" x2="318" y2="155" stroke="#F59E0B" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <line x1="290" y1="170" x2="310" y2="180" stroke="#F59E0B" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Brand name -->
+  <text x="200" y="330" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="42" fill="#1A365D" text-anchor="middle" letter-spacing="4">AUTO ESCOLA</text>
+  <text x="200" y="372" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="52" fill="url(#accentGrad)" text-anchor="middle" letter-spacing="6">PRONTO</text>
+</svg>
